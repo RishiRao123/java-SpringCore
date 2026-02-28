@@ -1,0 +1,19 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="engine" class="org.raoamigos.Engine" />
+
+<!--    This is way of setting setter injection of bean-->
+<!--    <bean id="car" class="org.raoamigos.Car" >-->
+<!--        <property name="engine" ref="engine" />-->
+<!--    </bean>-->
+
+<!--    This is the constructor configuration-->
+    <bean id="car" class="org.raoamigos.Car">
+        <constructor-arg ref="engine" />
+    </bean>
+
+</beans>
